@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "21st-dev": {
+      "url": "https://21st.dev/api/mcp"
+    },
+    "tailwind": {
+      "command": "node",
+      "args": [
+        "C:/Users/abc/AppData/Roaming/npm/node_modules/tailwindcss-mcp-server/build/index.js"
+      ]
+    },
+    "motion-dev": {
+      "url": "https://mcp.motion.dev"
+    },
+    "playwright": {
+      "command": "node",
+      "args": [
+        "C:/Users/abc/AppData/Roaming/npm/node_modules/@playwright/mcp/cli.js"
+      ]
+    }
+  }
+}
